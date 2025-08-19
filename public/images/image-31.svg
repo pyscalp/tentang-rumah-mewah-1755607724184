@@ -1,0 +1,7 @@
+// public/images/gallery-3.svg
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="600" height="400" fill="#9CA3AF"/>
+<circle cx="300" cy="200" r="150" fill="#6B7280"/>
+<path d="M300 50L350 150L450 150L380 220L400 320L300 270L200 320L220 220L150 150L250 150L300 50Z" fill="#4B5563"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#D1D5DB">Luxury Home 3</text>
+</svg>

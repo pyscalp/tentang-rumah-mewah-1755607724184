@@ -1,0 +1,7 @@
+// public/images/gallery-5.svg
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="600" height="400" fill="#4B5563"/>
+<path d="M0 0L600 400M600 0L0 400" stroke="#374151" stroke-width="10"/>
+<rect x="150" y="100" width="300" height="200" rx="10" ry="10" fill="#2D3748"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#D1D5DB">Luxury Home 5</text>
+</svg>
